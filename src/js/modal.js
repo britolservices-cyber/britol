@@ -54,6 +54,13 @@ const SM_SCOPES = {
     'Kitchen / food prep area — appliances, benches, mop',
     'Entry & corridors — vacuum & mop',
     'Staff rooms & offices — dust, vacuum, empty bins'
+  ],
+  gardening: [
+    'Lawn Mowing & Edging — front/back yards, whipper snipping, clipping removal or mulching',
+    'Lawn Health & Care — fertilising, weed control, aeration, top dressing & overseeding, turf installation',
+    'Garden Bed Maintenance — weeding garden beds & pathways, mulch application',
+    'Pruning & Shaping — pruning shrubs & small trees, hedge trimming & bush shaping',
+    'Planting Services — planting flowers, shrubs, and vegetables'
   ]
 };
 
@@ -63,7 +70,8 @@ const SM_LABELS = {
   medical: 'Medical Centre',
   restaurant: 'Restaurant / Café',
   carpet: 'Carpet Cleaning',
-  childcare: 'Childcare Centre'
+  childcare: 'Childcare Centre',
+  gardening: 'Lawn Care & Garden Maintenance'
 };
 
 let smSelected = 'office';
@@ -133,36 +141,45 @@ function initModal() {
     };
 
     /* ── Submit ── */
-    window.smSubmit = async function() {
-      var btn = document.getElementById('smSubmitBtn');
-      btn.textContent = 'Submitting…';
-      btn.disabled = true;
-
+    window.smSubmit = function() {
       var freq  = document.getElementById('smFreq');
       var days  = document.getElementById('smDays');
       var time  = document.getElementById('smTime');
 
-      var payload = {
-        service:   SM_LABELS[smSelected] || smSelected,
-        frequency: freq.options[freq.selectedIndex].text,
-        days:      days.options[days.selectedIndex].text,
-        startDate: document.getElementById('smStartDate').value || 'To be confirmed',
-        time:      time.options[time.selectedIndex].text,
-        name:      document.getElementById('smName').value.trim(),
-        phone:     document.getElementById('smPhone').value.trim(),
-        email:     document.getElementById('smEmail').value.trim(),
-        address:   document.getElementById('smAddress').value.trim(),
-        notes:     document.getElementById('smNotes').value.trim()
-      };
+      var name  = document.getElementById('smName').value.trim();
+      var phone = document.getElementById('smPhone').value.trim();
+      var email = document.getElementById('smEmail').value.trim();
 
-      try {
-        await postToApi('/api/send-booking', payload);
-        window.smGoStep(5);
-      } catch (err) {
-        btn.textContent = '✔ Confirm Booking';
-        btn.disabled = false;
-        alert('Sorry, there was a problem sending your booking.\nPlease call us on 0405 585 405.');
+      if (!name || !phone || !email) {
+        alert('Please fill in your Name, Phone, and Email in Step 3 before submitting.');
+        window.smGoStep(3);
+        return;
       }
+
+      var serviceName = SM_LABELS[smSelected] || smSelected || 'Cleaning Service';
+      var freqText = freq && freq.options[freq.selectedIndex] ? freq.options[freq.selectedIndex].text : '';
+      var daysText = days && days.options[days.selectedIndex] ? days.options[days.selectedIndex].text : '';
+      var startDate = document.getElementById('smStartDate').value || 'To be confirmed';
+      var timeText = time && time.options[time.selectedIndex] ? time.options[time.selectedIndex].text : '';
+      var address = document.getElementById('smAddress').value.trim() || 'Not specified';
+      var notes = document.getElementById('smNotes').value.trim() || 'None';
+
+      var whatsappNumber = '61405585405';
+      var waMessage = `Hello Britol Group,\n\nI would like to request a free quote / schedule a cleaning (South East Melbourne):\n\n` +
+        `• Service: ${serviceName}\n` +
+        `• Frequency: ${freqText}\n` +
+        `• Preferred Days: ${daysText}\n` +
+        `• Start Date: ${startDate}\n` +
+        `• Preferred Time: ${timeText}\n` +
+        `• Full Name: ${name}\n` +
+        `• Phone: ${phone}\n` +
+        `• Email: ${email}\n` +
+        `• Site Address: ${address}\n` +
+        `• Notes: ${notes}`;
+
+      var whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(waMessage)}`;
+      window.open(whatsappUrl, '_blank');
+      window.smGoStep(5);
     };
 
     /* ── Open / Close modal ── */

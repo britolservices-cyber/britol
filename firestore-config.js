@@ -49,6 +49,13 @@ const DEFAULT_CONFIG = {
       description: "Inviting, spotless retail spaces that make a great impression on every customer who walks through the door.",
       image: "images/retail-cleaning.png",
       category: "Commercial"
+    },
+    {
+      name: "Lawn Care & Garden Maintenance",
+      icon: "🌱",
+      description: "Complete lawn care, mowing, edging, weeding, hedge trimming, pruning, fertilising, and garden maintenance.",
+      image: "images/gardening.jpeg",
+      category: "Specialized"
     }
   ],
   formFields: {

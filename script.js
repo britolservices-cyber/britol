@@ -235,7 +235,7 @@ document.addEventListener('DOMContentLoaded', () => {
     counterObserver.observe(counterEl);
   }
 
-  // ── Quote Form Validation ──────────────
+  // ── Quote Form Validation & WhatsApp Redirection ──────────────
   const quoteForm = document.getElementById('quoteForm');
   if (quoteForm) {
     quoteForm.addEventListener('submit', (e) => {
@@ -243,6 +243,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const name = quoteForm.querySelector('#quoteName').value.trim();
       const email = quoteForm.querySelector('#quoteEmail').value.trim();
       const phone = quoteForm.querySelector('#quotePhone').value.trim();
+      const serviceSelect = quoteForm.querySelector('#quoteService');
+      const serviceText = serviceSelect && serviceSelect.selectedIndex >= 0 ? serviceSelect.options[serviceSelect.selectedIndex].text : '';
+      const message = quoteForm.querySelector('#quoteMessage').value.trim();
 
       if (!name || !email || !phone) {
         showNotification('Please fill in all required fields.', 'error');
@@ -254,7 +257,23 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      showNotification('Thank you! We\'ll get back to you within 24 hours. 🎉', 'success');
+      const whatsappNumber = '61405585405';
+      let waMessage = `Hello Britol Group,\n\nI would like to request a free quote (South East Melbourne):\n\n` +
+        `• Full Name: ${name}\n` +
+        `• Email: ${email}\n` +
+        `• Phone: ${phone}\n`;
+
+      if (serviceText && serviceSelect.value) {
+        waMessage += `• Service Needed: ${serviceText}\n`;
+      }
+
+      if (message) {
+        waMessage += `• Message: ${message}\n`;
+      }
+
+      const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(waMessage)}`;
+      showNotification('Opening WhatsApp chat with your quote details... 💬', 'success');
+      window.open(whatsappUrl, '_blank');
       quoteForm.reset();
     });
   }

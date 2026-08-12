@@ -7,15 +7,15 @@ function initForms() {
     // ── Quote Form ─────────────────────────
     const quoteForm = document.getElementById('quoteForm');
     if (quoteForm) {
-      quoteForm.addEventListener('submit', async (e) => {
+      quoteForm.addEventListener('submit', (e) => {
         e.preventDefault();
 
         const name = quoteForm.querySelector('#quoteName').value.trim();
         const email = quoteForm.querySelector('#quoteEmail').value.trim();
         const phone = quoteForm.querySelector('#quotePhone').value.trim();
-        const service = quoteForm.querySelector('#quoteService').value;
+        const serviceSelect = quoteForm.querySelector('#quoteService');
+        const serviceText = serviceSelect && serviceSelect.selectedIndex >= 0 ? serviceSelect.options[serviceSelect.selectedIndex].text : '';
         const message = quoteForm.querySelector('#quoteMessage').value.trim();
-        const submitBtn = quoteForm.querySelector('button[type="submit"]');
 
         if (!name || !email || !phone) {
           showNotification('Please fill in all required fields.', 'error');
@@ -27,20 +27,26 @@ function initForms() {
           return;
         }
 
-        const originalText = submitBtn.textContent;
-        submitBtn.textContent = 'Sending…';
-        submitBtn.disabled = true;
+        // WhatsApp redirection without backend dependency
+        const whatsappNumber = '61405585405';
+        let waMessage = `Hello Britol Group,\n\nI would like to request a free quote (South East Melbourne):\n\n` +
+          `• Full Name: ${name}\n` +
+          `• Email: ${email}\n` +
+          `• Phone: ${phone}\n`;
 
-        try {
-          await postToApi('/api/send-quote', { name, email, phone, service, message });
-          showNotification('Thank you! We\'ll get back to you within 24 hours. 🎉', 'success');
-          quoteForm.reset();
-        } catch (err) {
-          showNotification(err.message || 'Failed to send request. Please try again.', 'error');
-        } finally {
-          submitBtn.textContent = originalText;
-          submitBtn.disabled = false;
+        if (serviceText && serviceSelect.value) {
+          waMessage += `• Service Needed: ${serviceText}\n`;
         }
+
+        if (message) {
+          waMessage += `• Message: ${message}\n`;
+        }
+
+        const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(waMessage)}`;
+
+        showNotification('Opening WhatsApp chat with your quote details... 💬', 'success');
+        window.open(whatsappUrl, '_blank');
+        quoteForm.reset();
       });
     }
 
