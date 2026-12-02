@@ -28,7 +28,7 @@ function initForms() {
         }
 
         // WhatsApp redirection without backend dependency
-        const whatsappNumber = '61405585405';
+        const whatsappNumber = '61468622786';
         let waMessage = `Hello Britol Group,\n\nI would like to request a free quote (South East Melbourne):\n\n` +
           `• Full Name: ${name}\n` +
           `• Email: ${email}\n` +

@@ -61,6 +61,24 @@ const SM_SCOPES = {
     'Garden Bed Maintenance — weeding garden beds & pathways, mulch application',
     'Pruning & Shaping — pruning shrubs & small trees, hedge trimming & bush shaping',
     'Planting Services — planting flowers, shrubs, and vegetables'
+  ],
+  solar: [
+    'Pre-clean panel & roof safety inspection',
+    'Thorough removal of dust, dirt, pollen & bird droppings',
+    'Streak-free eco-friendly rinse to maximise sunlight exposure',
+    'Post-clean visual check for panel efficiency & surface condition'
+  ],
+  gutter: [
+    'Removal of accumulated leaves, dirt, sticks & roof debris',
+    'Full gutter channel & downpipe clearing to prevent blockages',
+    'Flush & flow check to protect against rainwater overflow & leaks',
+    'Residential, commercial, office & warehouse gutter maintenance'
+  ],
+  birdproofing: [
+    'Roof & solar array perimeter assessment for nesting & entry points',
+    'Safe removal of existing bird debris & droppings beneath panels',
+    'Heavy-duty UV-stabilised solar bird proofing net / mesh installation',
+    'Non-invasive clip fastening that protects roof & panel warranties'
   ]
 };
 
@@ -71,7 +89,10 @@ const SM_LABELS = {
   restaurant: 'Restaurant / Café',
   carpet: 'Carpet Cleaning',
   childcare: 'Childcare Centre',
-  gardening: 'Lawn Care & Garden Maintenance'
+  gardening: 'Lawn Care & Garden Maintenance',
+  solar: 'Solar Panel Cleaning',
+  gutter: 'Gutter Cleaning',
+  birdproofing: 'Solar Bird Proofing Net Installation'
 };
 
 let smSelected = 'office';
@@ -164,7 +185,7 @@ function initModal() {
       var address = document.getElementById('smAddress').value.trim() || 'Not specified';
       var notes = document.getElementById('smNotes').value.trim() || 'None';
 
-      var whatsappNumber = '61405585405';
+      var whatsappNumber = '61468622786';
       var waMessage = `Hello Britol Group,\n\nI would like to request a free quote / schedule a cleaning (South East Melbourne):\n\n` +
         `• Service: ${serviceName}\n` +
         `• Frequency: ${freqText}\n` +
@@ -183,7 +204,14 @@ function initModal() {
     };
 
     /* ── Open / Close modal ── */
-    window.openSchedulingModal = function() {
+    window.openSchedulingModal = function(preselectSvc) {
+      if (preselectSvc && SM_SCOPES[preselectSvc]) {
+        smSelected = preselectSvc;
+        document.querySelectorAll('.sm-svc-card').forEach(function(c) {
+          c.classList.toggle('selected', c.dataset.svc === preselectSvc);
+        });
+        smRenderScope(preselectSvc);
+      }
       window.smGoStep(1);
       document.getElementById('schedulingModalOverlay').classList.add('open');
       document.body.style.overflow = 'hidden';

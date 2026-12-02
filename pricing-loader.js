@@ -3,7 +3,7 @@
    Loads admin-configured pricing from Firestore
    ============================================ */
 
-import { initializeApp } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-app.js";
+import { initializeApp, getApps } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-app.js";
 import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-firestore.js";
 
 // Firebase Config
@@ -17,8 +17,8 @@ const firebaseConfig = {
   measurementId: "G-4CSDHVYKY8"
 };
 
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
+// Initialize Firebase using a named app so it does not collide with the default analytics app
+const app = getApps().find(a => a.name === 'britoldata') || initializeApp(firebaseConfig, 'britoldata');
 const db = getFirestore(app);
 
 // Service name mapping: data attribute -> Firebase key

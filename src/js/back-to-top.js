@@ -5,6 +5,7 @@
 function initBackToTop() {
   document.addEventListener('DOMContentLoaded', () => {
     const backToTop = document.querySelector('.back-to-top');
+    if (!backToTop) return;
 
     window.addEventListener('scroll', () => {
       if (window.scrollY > 600) {

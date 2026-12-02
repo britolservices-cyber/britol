@@ -9,28 +9,30 @@
     <meta name="language" content="English" />
     <meta name="revisit-after" content="7 days" />
     <meta name="author" content="Britol Group Pty Ltd" />
-    
-    <title>Cleaning Services South East Melbourne | Eco-Friendly | Dandenong, Pakenham | Britol Group</title>
+
+    <title>Cleaning, Solar Panel &amp; Gutter Cleaning South East Melbourne | Britol Group</title>
     <meta name="description"
-        content="Professional eco-friendly cleaning services in South East Melbourne. Office, medical & carpet cleaning in Dandenong, Pakenham, Narre Warren, Frankston. 12+ years experience. Competitive pricing. Free quotes." />
+        content="Professional eco-friendly commercial cleaning, solar panel cleaning, gutter cleaning &amp; solar bird proofing net installation in South East Melbourne. Serving Dandenong, Pakenham, Narre Warren, Cranbourne, Berwick &amp; Frankston. Free quotes." />
     <meta name="keywords"
-        content="cleaning services Dandenong, office cleaning Pakenham, professional cleaners South East Melbourne, eco-friendly cleaning Melbourne, carpet cleaning Narre Warren, body corporate cleaning Frankston, competitive cleaning prices, commercial cleaning Cranbourne, childcare cleaning Berwick, medical centre cleaning SE Melbourne" />
-    
+        content="cleaning services Dandenong, solar panel cleaning South East Melbourne, gutter cleaning Melbourne, solar bird proofing net installation, office cleaning Pakenham, gutter cleaning Pakenham, solar panel cleaning Cranbourne, gutter cleaning Narre Warren, commercial cleaning South East Melbourne, eco-friendly cleaning Melbourne" />
+
     <!-- ═══ Open Graph SEO ═══ -->
     <meta property="og:type" content="business.business" />
     <meta property="og:title" content="Britol Group — Eco-Friendly Cleaning Services South East Melbourne" />
-    <meta property="og:description" content="Professional, affordable & eco-friendly cleaning in Dandenong, Pakenham, Narre Warren & SE Melbourne. 12+ years trusted experience." />
+    <meta property="og:description"
+        content="Professional, affordable & eco-friendly cleaning in Dandenong, Pakenham, Narre Warren & SE Melbourne. 12+ years trusted experience." />
     <meta property="og:url" content="https://britolgroup.com.au" />
     <meta property="og:image" content="https://britolgroup.com.au/images/logo.png" />
     <meta property="og:site_name" content="Britol Group" />
     <meta property="og:locale" content="en_AU" />
-    
+
     <!-- ═══ Twitter Card SEO ═══ -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Eco-Friendly Cleaning Services South East Melbourne" />
-    <meta name="twitter:description" content="Professional cleaning for offices, medical centres & homes in Dandenong, Pakenham, Narre Warren. Free quotes. 12+ years experience." />
+    <meta name="twitter:description"
+        content="Professional cleaning for offices, medical centres & homes in Dandenong, Pakenham, Narre Warren. Free quotes. 12+ years experience." />
     <meta name="twitter:image" content="https://britolgroup.com.au/images/logo.png" />
-    
+
     <!-- ═══ Local Business Schema Markup ═══ -->
     <script type="application/ld+json">
     {
@@ -40,7 +42,7 @@
       "image": "https://britolgroup.com.au/images/logo.png",
       "description": "Eco-friendly professional cleaning services in South East Melbourne. Office, medical & carpet cleaning with 12+ years experience.",
       "url": "https://britolgroup.com.au",
-      "telephone": "1300-BRITOL",
+      "telephone": "+61 468 622 786",
       "priceRange": "$$",
       "areaServed": [
         {
@@ -103,7 +105,7 @@
       }
     }
     </script>
-    
+
     <!-- ═══ Organization Schema ═══ -->
     <script type="application/ld+json">
     {
@@ -130,7 +132,7 @@
       }
     }
     </script>
-    
+
     <!-- ═══ Breadcrumb Schema ═══ -->
     <script type="application/ld+json">
     {
@@ -164,10 +166,10 @@
       ]
     }
     </script>
-    
+
     <!-- ═══ Font Awesome Icons ═══ -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    
+
     <!-- ═══ CSS Modules ═══ -->
     <link rel="stylesheet" href="src/css/variables.css" />
     <link rel="stylesheet" href="src/css/main.css" />
@@ -187,8 +189,9 @@
     <link rel="stylesheet" href="src/css/footer.css" />
     <link rel="stylesheet" href="src/css/modal.css" />
     <link rel="stylesheet" href="src/css/animations.css" />
+    <link rel="stylesheet" href="src/css/new-services.css" />
     <link rel="stylesheet" href="src/css/responsive.css" />
-    
+
     <link rel="icon" type="image/png" href="images/logo.png" />
 </head>
 
@@ -225,6 +228,8 @@
             </a>
             <div class="nav-links" id="navLinks">
                 <a href="#home" class="active">Home</a>
+                <a href="#new-services" class="nav-new-link">Solar &amp; Gutter <span
+                        class="nav-badge-new">NEW</span></a>
                 <a href="#services">Services</a>
                 <a href="#gallery">Our Gallery</a>
                 <a href="#about">About Us</a>
@@ -251,7 +256,9 @@
                 South East Melbourne's Trusted Eco-Friendly Cleaners Since 2014
             </div>
             <h1>Feel the <span class="highlight">Freshness</span></h1>
-            <p>Professional, eco-friendly cleaning for offices, medical centres & homes across South East Melbourne. 12+ years of trusted expertise. Competitive pricing. Free quotes in Dandenong, Pakenham, Narre Warren, Frankston & surrounding areas.</p>
+            <p>Professional, eco-friendly cleaning for offices, medical centres & homes across South East Melbourne. 12+
+                years of trusted expertise. Competitive pricing. Free quotes in Dandenong, Pakenham, Narre Warren,
+                Frankston & surrounding areas.</p>
             <div class="hero-buttons">
                 <!-- Updated: now opens the scheduling modal instead of scrolling to contact -->
                 <button class="btn btn-primary" id="scheduleBtn" onclick="openSchedulingModal()">
@@ -264,792 +271,1013 @@
         </div>
     </section>
 
-    <!-- ═══ Services Section ═══ -->
-    <section class="services" id="services">
+    <!-- ═══ Newly Introduced Services Spotlight ═══ -->
+    <section class="new-services-spotlight" id="new-services">
         <div class="container">
             <div class="section-heading">
-                <div class="section-tag">✦ Professional Cleaning Services</div>
-                <h2>Eco-Friendly Cleaning for South East Melbourne <span class="accent">Businesses</span></h2>
-                <p>Professional, sustainable cleaning solutions for offices, medical centres, childcare facilities and more across Dandenong, Pakenham, Narre Warren, and South East Melbourne.</p>
+                <h2>Solar Panel Cleaning, Gutter Cleaning &amp; <span class="accent">Bird Proofing</span></h2>
+                <p>Protecting residential and commercial properties across Dandenong, Pakenham, Narre Warren,
+                    Cranbourne, Berwick, Frankston and surrounding South East Melbourne suburbs.</p>
             </div>
-            <div class="services-grid">
-                <!-- Card 1 -->
-                <div class="service-card">
-                    <div class="service-card-img">
-                        <img src="images/office clenaing 6.jpeg" alt="Office Cleaning" loading="lazy" />
-                        
-                    </div>
-                    <div class="service-card-body">
-                        <h3>Office Cleaning</h3>
-                        <p>Keep your workspace immaculate with our comprehensive office cleaning services. We handle
-                            everything from desks to floors.</p>
-                    </div>
-                </div>
-                <!-- Card 2 -->
-                <div class="service-card">
-                    <div class="service-card-img">
-                        <img src="images/medical center  cleaning.avif" alt="Medical Centre Cleaning" loading="lazy" />
-                        
-                    </div>
-                    <div class="service-card-body">
-                        <h3>Medical Centre Cleaning</h3>
-                        <p>Stringent sanitation protocols for clinics and healthcare facilities, meeting the highest
-                            hygiene standards.</p>
-                    </div>
-                </div>
-                <!-- Card 3 -->
-                <div class="service-card">
-                    <div class="service-card-img">
-                        <img src="images/office cleaning 5.jpeg" alt="Carpet Cleaning" loading="lazy" />
-                       
-                    </div>
-                    <div class="service-card-body">
-                        <h3>Carpet Cleaning</h3>
-                        <p>Deep steam cleaning and stain removal to restore your carpets to their original glory. Fresh
-                            and allergen-free.</p>
-                    </div>
-                </div>
-                <!-- Card 4 -->
-                <div class="service-card">
-                    <div class="service-card-img">
-                        <img src="images/body cooperate.jpeg" alt="Body Corporate Cleaning" loading="lazy" />
-                       
-                    </div>
-                    <div class="service-card-body">
-                        <h3>Body Corporate &amp; Strata Cleaning</h3>
-                        <p>Professional common area maintenance for residential and commercial strata properties across
-                            Melbourne.</p>
-                    </div>
-                </div>
-                <!-- Card 5 -->
-                <div class="service-card">
-                    <div class="service-card-img">
-                        <img src="images\child center cleaning.jpg" alt="Childcare Centre Cleaning" loading="lazy" />
-                        
-                    </div>
-                    <div class="service-card-body">
-                        <h3>Childcare Centre Cleaning</h3>
-                        <p>Safe, non-toxic cleaning for early learning centres. We use child-safe products to protect
-                            little ones.</p>
-                    </div>
-                </div>
-                <!-- Card 6 -->
-                <div class="service-card">
-                    <div class="service-card-img">
-                        <img src="images/floor cleaning.jpeg" alt="Retail & Common Area Cleaning" loading="lazy" />
-                        
-                    </div>
-                    <div class="service-card-body">
-                        <h3>Retail &amp; Common Area Cleaning</h3>
-                        <p>Inviting, spotless retail spaces that make a great impression on every customer who walks
-                            through the door.</p>
-                    </div>
-                </div>
-                <!-- Card 7 -->
-                <div class="service-card">
-                    <div class="service-card-img">
-                        <img src="images/gardening.jpeg" alt="Lawn Care & Garden Maintenance Services" loading="lazy" />
-                    </div>
-                    <div class="service-card-body">
-                        <h3>Lawn Care &amp; Garden Maintenance</h3>
-                        <p>Complete lawn mowing, edging, whipper snipping, weeding, pruning, hedge shaping, fertilising, mulching, and garden upkeep.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- ═══ Why Choose Us Section ═══ -->
-    <section class="why-choose-us">
-        <div class="container">
-            <div class="section-heading">
-                <div class="section-tag"><i class="fas fa-star"></i> Why Choose Britol Group</div>
-                <h2>Why <span class="accent">South East Melbourne Chooses Us</span></h2>
-                <p>Eco-friendly, professional, and affordable cleaning services trusted by hundreds of businesses across Dandenong, Pakenham, Narre Warren, Frankston and beyond.</p>
-            </div>
-            <div class="reasons-grid">
-                <div class="reason-card reason-card-image">
-                    <div class="reason-badge-image">
-                        <img src="images/labour hire authority.webp" alt="Labour Hire Authority" loading="lazy" />
+            <div class="spotlight-grid">
+                <!-- 1. Gutter Cleaning -->
+                <article class="spotlight-card">
+                    <div class="spotlight-card-media">
+                        <img class="spotlight-main-img"
+                            src="images/gutter%20and%20solar%20services/gutter%20clearning%20after.jpeg"
+                            alt="Gutter cleaning after service in South East Melbourne" loading="lazy" />
+                        <span class="spotlight-pill">NEW · Gutter Cleaning</span>
                     </div>
-                    <h3>Authorised Provider</h3>
-                    <p>Labour hire provider authorised by the Labour Hire Authority. Your trusted, verified partner.</p>
-                </div>
-                <div class="reason-card reason-card-image">
-                    <div class="reason-badge-image">
-                        <img src="images/worksafe.webp" alt="WorkSafe Victoria" loading="lazy" />
+                    <div class="spotlight-card-body">
+                        <h3>Gutter Cleaning</h3>
+                        <p>Protect your property with our thorough gutter cleaning services. We remove leaves, dirt,
+                            sticks and accumulated debris from gutters and downpipes to help prevent blockages, water
+                            overflow and potential property damage.</p>
+
+                        </ul>
+                        <div class="spotlight-card-actions">
+
+                            <a href="/gutter-cleaning-melbourne/" class="btn-sm-outline">Learn More →</a>
+                        </div>
                     </div>
-                    <h3>Insured Workers</h3>
-                    <p>Insured workers from Work Safe Victoria for your peace of mind and full protection.</p>
-                </div>
-                <div class="reason-card">
-                    <div class="reason-icon"><i class="fas fa-shield-alt"></i></div>
-                    <h3>Fully Insured & Professional Team</h3>
-                    <p>Complete peace of mind with our fully insured and highly trained professional cleaners.</p>
-                </div>
-                
-                <div class="reason-card">
-                    <div class="reason-icon"><i class="fas fa-leaf"></i></div>
-                    <h3>Eco-Friendly Cleaning Products</h3>
-                    <p>We care for your health and the environment using sustainable, non-toxic cleaning solutions.</p>
-                </div>
-                <div class="reason-card">
-                    <div class="reason-icon"><i class="fas fa-calendar-alt"></i></div>
-                    <h3>Flexible Booking</h3>
-                    <p>Schedule cleanings that fit your lifestyle — weekdays, weekends, or after-hours available.</p>
-                </div>
-                <div class="reason-card">
-                    <div class="reason-icon"><i class="fas fa-dollar-sign"></i></div>
-                    <h3>Competitive Pricing</h3>
-                    <p>Premium quality service at competitive rates — exceptional value for your investment.</p>
-                </div>
-                <div class="reason-card">
-                    <div class="reason-icon"><i class="fas fa-hotel"></i></div>
-                    <h3>Trusted by Hotels & Businesses</h3>
-                    <p>Thousands of satisfied hotels and businesses across Melbourne rely on Britol Group.</p>
-                </div>
-                
-            </div>
-        </div>
-    </section>
+                </article>
 
-    <!-- ═══ Insurance Coverage Section ═══ -->
-    <section class="insurance-section">
-        <div class="container">
-            <div class="insurance-content">
-                <div class="insurance-text">
-                    <h2>Your Peace of Mind is Our Priority</h2>
-                    <p>We are fully covered by BizCover insurance, ensuring comprehensive protection for all our clients and their properties. Rest assured that you're working with a fully insured, professional cleaning company.</p>
-                </div>
-                <div class="insurance-badge">
-                    <img src="images/biz cover .jpeg" alt="BizCover Insurance" loading="lazy" />
-                </div>
-            </div>
-        </div>
-    </section>
+                <!-- 2. Solar Panel Cleaning -->
+                <article class="spotlight-card">
+                    <div class="spotlight-card-media">
+                        <img class="spotlight-main-img"
+                            src="images/gutter%20and%20solar%20services/solar%20cleaning%20after.jpeg"
+                            alt="Solar panel cleaning after service in South East Melbourne" loading="lazy" />
+                        <span class="spotlight-pill">NEW · Solar Cleaning</span>
+                    </div>
+                    <div class="spotlight-card-body">
+                        <h3>Solar Panel Cleaning</h3>
+                        <p>Keep your solar panels clean and operating efficiently. We remove dust, dirt, bird droppings
+                            and environmental buildup to maximise sunlight exposure, maintain efficiency and protect
+                            your solar investment.</p>
 
-    <!-- ═══ Gallery Section ═══ -->
-    <section class="gallery" id="gallery">
-        <div class="container">
-            <div class="section-heading">
-                <div class="section-tag">📸 Our Work</div>
-                <h2>Crystal Clear <span class="accent">Cleaning Showcase</span></h2>
-                <p>See the difference we make — before and after transformations that speak louder than words.</p>
-            </div>
-            <div class="gallery-grid">
-                <div class="gallery-item">
-                    <img src="images/office cleaning 3 .jpeg" alt="Sparkling clean office" loading="lazy" />
-                </div>
-                <div class="gallery-item">
-                    <img src="images/office cleaning 5.jpeg" alt="Office deep clean" loading="lazy" />
-                </div>
-                <div class="gallery-item">
-                    <img src="images/wash room cleaning 4.jpeg" alt="Medical centre sanitized" loading="lazy" />
-                </div>
-                <div class="gallery-item">
-                    <img src="images/floor cleaning.jpeg" alt="Carpet restored" loading="lazy" />
-                </div>
-                <div class="gallery-item">
-                    <img src="images/floor cleaning3.jpeg" alt="Childcare centre cleaned" loading="lazy" />
-                </div>
-                <div class="gallery-item">
-                    <img src="images/kitchen cleaning 2.jpeg" alt="Retail space polished" loading="lazy" />
-                </div>
-                <div class="gallery-item">
-                    <img src="images/office clenaing 4.jpeg" alt="Modern office clean" loading="lazy" />
-                </div>
-                <div class="gallery-item">
-                    <img src="images/office clenaing 6.jpeg" alt="Corporate workspace" loading="lazy" />
-                </div>
-                <div class="gallery-item">
-                    <img src="images/floor cleaning2.jpeg" alt="Floor polishing service" loading="lazy" />
-                </div>
-                <div class="gallery-item">
-                    <img src="images/floor cleaning4.jpeg" alt="Sparkling floors" loading="lazy" />
-                </div>
-                <div class="gallery-item">
-                    <img src="images/wash room cleaning 6.jpeg" alt="Washroom sanitization" loading="lazy" />
-                </div>
-                <div class="gallery-item">
-                    <img src="images/kitchen cleaning.jpeg" alt="Kitchen deep clean" loading="lazy" />
-                </div>
-            </div>
-        </div>
-    </section>
+                        <div class="spotlight-card-actions">
 
-    <!-- ═══ Testimonials ═══ -->
-    <section class="testimonials" id="testimonials">
-        <div class="container">
-            <div class="section-heading">
-                <div class="section-tag">💬 Reviews</div>
-                <h2>Crystal Clear <span class="accent">Testimonials</span></h2>
-                <p>Discover what our happy customers have to say about Britol Group.</p>
+                            <a href="/solar-panel-cleaning-melbourne/" class="btn-sm-outline">Learn More →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. Solar Bird Proofing Net Installation -->
+                <article class="spotlight-card">
+                    <div class="spotlight-card-media">
+                        <img class="spotlight-main-img"
+                            src="images/gutter%20and%20solar%20services/solar%20panel%20bird%20proofing%20net%20installation%20.jpeg"
+                            alt="Solar panel bird proofing net installation in South East Melbourne" loading="lazy" />
+                        <span class="spotlight-pill">NEW · Bird Proofing</span>
+                    </div>
+                    <div class="spotlight-card-body">
+                        <h3>Solar Bird Proofing Net Installation</h3>
+                        <p>Stop pigeons and birds from nesting under your solar panels. We install durable,
+                            weather-resistant bird proofing netting around your solar array to prevent droppings, wiring
+                            damage and costly efficiency loss.</p>
+
+                        <div class="spotlight-card-actions">
+
+                            <a href="/solar-panel-cleaning-melbourne/#bird-proofing" class="btn-sm-outline">Learn More
+                                →</a>
+                        </div>
+                    </div>
+                </article>
             </div>
-            <div class="testimonials-slider">
-                <div class="testimonials-track">
-                    <!-- Slide 1 -->
-                    <div class="testimonial-card">
-                        <div class="testimonial-card-inner">
-                            <div class="testimonial-stars">
-                                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+
+
+
+            <!-- ═══ Services Section ═══ -->
+            <section class="services" id="services">
+                <div class="container">
+                    <div class="section-heading">
+                        <div class="section-tag">✦ Professional Cleaning Services</div>
+                        <h2>Eco-Friendly Cleaning for South East Melbourne <span class="accent">Businesses</span></h2>
+                        <p>Professional, sustainable cleaning solutions for offices, medical centres, childcare
+                            facilities and more across Dandenong, Pakenham, Narre Warren, and South East Melbourne.</p>
+                    </div>
+                    <div class="services-grid">
+                        <!-- Card 1 -->
+                        <div class="service-card">
+                            <div class="service-card-img">
+                                <img src="images/office clenaing 6.jpeg" alt="Office Cleaning" loading="lazy" />
+
                             </div>
-                            <blockquote>"Britol Group transformed our office! The team was professional, thorough and
-                                left everything sparkling. We've been using them for over two years now and wouldn't
-                                switch for anything."</blockquote>
-                            <div class="testimonial-author">
-                                <div class="testimonial-author-avatar">SR</div>
-                                <div class="testimonial-author-info">
-                                    <h4>Sarah Richardson</h4>
-                                    <p>Office Manager, Melbourne CBD</p>
+                            <div class="service-card-body">
+                                <h3>Office Cleaning</h3>
+                                <p>Keep your workspace immaculate with our comprehensive office cleaning services. We
+                                    handle
+                                    everything from desks to floors.</p>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="service-card">
+                            <div class="service-card-img">
+                                <img src="images/medical center  cleaning.avif" alt="Medical Centre Cleaning"
+                                    loading="lazy" />
+
+                            </div>
+                            <div class="service-card-body">
+                                <h3>Medical Centre Cleaning</h3>
+                                <p>Stringent sanitation protocols for clinics and healthcare facilities, meeting the
+                                    highest
+                                    hygiene standards.</p>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="service-card">
+                            <div class="service-card-img">
+                                <img src="images/office cleaning 5.jpeg" alt="Carpet Cleaning" loading="lazy" />
+
+                            </div>
+                            <div class="service-card-body">
+                                <h3>Carpet Cleaning</h3>
+                                <p>Deep steam cleaning and stain removal to restore your carpets to their original
+                                    glory. Fresh
+                                    and allergen-free.</p>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="service-card">
+                            <div class="service-card-img">
+                                <img src="images/body cooperate.jpeg" alt="Body Corporate Cleaning" loading="lazy" />
+
+                            </div>
+                            <div class="service-card-body">
+                                <h3>Body Corporate &amp; Strata Cleaning</h3>
+                                <p>Professional common area maintenance for residential and commercial strata properties
+                                    across
+                                    Melbourne.</p>
+                            </div>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="service-card">
+                            <div class="service-card-img">
+                                <img src="images/child center cleaning.jpg" alt="Childcare Centre Cleaning"
+                                    loading="lazy" />
+
+                            </div>
+                            <div class="service-card-body">
+                                <h3>Childcare Centre Cleaning</h3>
+                                <p>Safe, non-toxic cleaning for early learning centres. We use child-safe products to
+                                    protect
+                                    little ones.</p>
+                            </div>
+                        </div>
+                        <!-- Card 6 -->
+                        <div class="service-card">
+                            <div class="service-card-img">
+                                <img src="images/floor cleaning.jpeg" alt="Retail & Common Area Cleaning"
+                                    loading="lazy" />
+
+                            </div>
+                            <div class="service-card-body">
+                                <h3>Retail &amp; Common Area Cleaning</h3>
+                                <p>Inviting, spotless retail spaces that make a great impression on every customer who
+                                    walks
+                                    through the door.</p>
+                            </div>
+                        </div>
+                        <!-- Card 7 -->
+                        <div class="service-card">
+                            <div class="service-card-img">
+                                <img src="images/gardening.jpeg" alt="Lawn Care & Garden Maintenance Services"
+                                    loading="lazy" />
+                            </div>
+                            <div class="service-card-body">
+                                <h3>Lawn Care &amp; Garden Maintenance</h3>
+                                <p>Complete lawn mowing, edging, whipper snipping, weeding, pruning, hedge shaping,
+                                    fertilising, mulching, and garden upkeep.</p>
+                            </div>
+                        </div>
+                        <!-- Card 8 (NEW) -->
+                        <div class="service-card">
+                            <div class="service-card-img">
+                                <span class="service-card-badge">NEW</span>
+                                <img src="images/gutter%20and%20solar%20services/solar%20cleaning%20after.jpeg"
+                                    alt="Solar Panel Cleaning South East Melbourne" loading="lazy" />
+                            </div>
+                            <div class="service-card-body">
+                                <h3>Solar Panel Cleaning</h3>
+                                <p>Remove dust, dirt and bird droppings to maximise sunlight exposure, maintain
+                                    efficiency and protect your solar investment.</p>
+                                <a href="/solar-panel-cleaning-melbourne/" class="service-card-link">View Solar Cleaning
+                                    Details →</a>
+                            </div>
+                        </div>
+                        <!-- Card 9 (NEW) -->
+                        <div class="service-card">
+                            <div class="service-card-img">
+                                <span class="service-card-badge">NEW</span>
+                                <img src="images/gutter%20and%20solar%20services/gutter%20clearning%20after.jpeg"
+                                    alt="Gutter Cleaning South East Melbourne" loading="lazy" />
+                            </div>
+                            <div class="service-card-body">
+                                <h3>Gutter Cleaning</h3>
+                                <p>Thorough removal of leaves, sticks and debris from gutters and downpipes to prevent
+                                    blockages, overflow and water damage.</p>
+                                <a href="/gutter-cleaning-melbourne/" class="service-card-link">View Gutter Cleaning
+                                    Details →</a>
+                            </div>
+                        </div>
+                        <!-- Card 10 (NEW) -->
+                        <div class="service-card">
+                            <div class="service-card-img">
+                                <span class="service-card-badge">NEW</span>
+                                <img src="images/gutter%20and%20solar%20services/solar%20panel%20bird%20proofing%20net%20installation%20.jpeg"
+                                    alt="Solar Bird Proofing Net Installation" loading="lazy" />
+                            </div>
+                            <div class="service-card-body">
+                                <h3>Solar Bird Proofing Net Installation</h3>
+                                <p>Durable perimeter bird netting to stop pigeons and birds nesting under solar panels
+                                    and protect roof wiring.</p>
+                                <a href="/solar-panel-cleaning-melbourne/#bird-proofing" class="service-card-link">View
+                                    Bird Proofing Details →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ═══ Why Choose Us Section ═══ -->
+            <section class="why-choose-us">
+                <div class="container">
+                    <div class="section-heading">
+                        <div class="section-tag"><i class="fas fa-star"></i> Why Choose Britol Group</div>
+                        <h2>Why <span class="accent">South East Melbourne Chooses Us</span></h2>
+                        <p>Eco-friendly, professional, and affordable cleaning services trusted by hundreds of
+                            businesses across Dandenong, Pakenham, Narre Warren, Frankston and beyond.</p>
+                    </div>
+                    <div class="reasons-grid">
+                        <div class="reason-card reason-card-image">
+                            <div class="reason-badge-image">
+                                <img src="images/labour hire authority.webp" alt="Labour Hire Authority"
+                                    loading="lazy" />
+                            </div>
+                            <h3>Authorised Provider</h3>
+                            <p>Labour hire provider authorised by the Labour Hire Authority. Your trusted, verified
+                                partner.</p>
+                        </div>
+                        <div class="reason-card reason-card-image">
+                            <div class="reason-badge-image">
+                                <img src="images/worksafe.webp" alt="WorkSafe Victoria" loading="lazy" />
+                            </div>
+                            <h3>Insured Workers</h3>
+                            <p>Insured workers from Work Safe Victoria for your peace of mind and full protection.</p>
+                        </div>
+                        <div class="reason-card">
+                            <div class="reason-icon"><i class="fas fa-shield-alt"></i></div>
+                            <h3>Fully Insured & Professional Team</h3>
+                            <p>Complete peace of mind with our fully insured and highly trained professional cleaners.
+                            </p>
+                        </div>
+
+                        <div class="reason-card">
+                            <div class="reason-icon"><i class="fas fa-leaf"></i></div>
+                            <h3>Eco-Friendly Cleaning Products</h3>
+                            <p>We care for your health and the environment using sustainable, non-toxic cleaning
+                                solutions.</p>
+                        </div>
+                        <div class="reason-card">
+                            <div class="reason-icon"><i class="fas fa-calendar-alt"></i></div>
+                            <h3>Flexible Booking</h3>
+                            <p>Schedule cleanings that fit your lifestyle — weekdays, weekends, or after-hours
+                                available.</p>
+                        </div>
+                        <div class="reason-card">
+                            <div class="reason-icon"><i class="fas fa-dollar-sign"></i></div>
+                            <h3>Competitive Pricing</h3>
+                            <p>Premium quality service at competitive rates — exceptional value for your investment.</p>
+                        </div>
+                        <div class="reason-card">
+                            <div class="reason-icon"><i class="fas fa-hotel"></i></div>
+                            <h3>Trusted by Hotels & Businesses</h3>
+                            <p>Thousands of satisfied hotels and businesses across Melbourne rely on Britol Group.</p>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- ═══ Insurance Coverage Section ═══ -->
+            <section class="insurance-section">
+                <div class="container">
+                    <div class="insurance-content">
+                        <div class="insurance-text">
+                            <h2>Your Peace of Mind is Our Priority</h2>
+                            <p>We are fully covered by BizCover insurance, ensuring comprehensive protection for all our
+                                clients and their properties. Rest assured that you're working with a fully insured,
+                                professional cleaning company.</p>
+                        </div>
+                        <div class="insurance-badge">
+                            <img src="images/biz cover .jpeg" alt="BizCover Insurance" loading="lazy" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ═══ Gallery Section ═══ -->
+            <section class="gallery" id="gallery">
+                <div class="container">
+                    <div class="section-heading">
+                        <div class="section-tag">📸 Our Work</div>
+                        <h2>Crystal Clear <span class="accent">Cleaning Showcase</span></h2>
+                        <p>See the difference we make — before and after transformations that speak louder than words.
+                        </p>
+                    </div>
+                    <div class="gallery-grid">
+                        <div class="gallery-item">
+                            <img src="images/office cleaning 3 .jpeg" alt="Sparkling clean office" loading="lazy" />
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/office cleaning 5.jpeg" alt="Office deep clean" loading="lazy" />
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/wash room cleaning 4.jpeg" alt="Medical centre sanitized" loading="lazy" />
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/floor cleaning.jpeg" alt="Carpet restored" loading="lazy" />
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/floor cleaning3.jpeg" alt="Childcare centre cleaned" loading="lazy" />
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/kitchen cleaning 2.jpeg" alt="Retail space polished" loading="lazy" />
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/office clenaing 4.jpeg" alt="Modern office clean" loading="lazy" />
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/office clenaing 6.jpeg" alt="Corporate workspace" loading="lazy" />
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/floor cleaning2.jpeg" alt="Floor polishing service" loading="lazy" />
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/floor cleaning4.jpeg" alt="Sparkling floors" loading="lazy" />
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/wash room cleaning 6.jpeg" alt="Washroom sanitization" loading="lazy" />
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/kitchen cleaning.jpeg" alt="Kitchen deep clean" loading="lazy" />
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/gutter%20and%20solar%20services/gutter%20clearning%20before.jpeg"
+                                alt="Gutter cleaning before" loading="lazy" />
+                            <div class="gallery-overlay"><span>Gutter Cleaning — Before</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/gutter%20and%20solar%20services/gutter%20clearning%20after.jpeg"
+                                alt="Gutter cleaning after" loading="lazy" />
+                            <div class="gallery-overlay"><span>Gutter Cleaning — After</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/gutter%20and%20solar%20services/solar%20clearning%20before.jpeg"
+                                alt="Solar panel cleaning before" loading="lazy" />
+                            <div class="gallery-overlay"><span>Solar Cleaning — Before</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/gutter%20and%20solar%20services/solar%20cleaning%20after.jpeg"
+                                alt="Solar panel cleaning after" loading="lazy" />
+                            <div class="gallery-overlay"><span>Solar Cleaning — After</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/gutter%20and%20solar%20services/solar%20panel%20bird%20proofing%20net%20installation%20.jpeg"
+                                alt="Solar bird proofing net installation" loading="lazy" />
+                            <div class="gallery-overlay"><span>Solar Bird Proofing Net Installation</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/gutter%20and%20solar%20services/soloar%20cleaning%20process%202.jpeg"
+                                alt="Solar panel cleaning in progress" loading="lazy" />
+                            <div class="gallery-overlay"><span>Solar Panel Cleaning Process</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ═══ Testimonials ═══ -->
+            <section class="testimonials" id="testimonials">
+                <div class="container">
+                    <div class="section-heading">
+                        <div class="section-tag">💬 Reviews</div>
+                        <h2>Crystal Clear <span class="accent">Testimonials</span></h2>
+                        <p>Discover what our happy customers have to say about Britol Group.</p>
+                    </div>
+                    <div class="testimonials-slider">
+                        <div class="testimonials-track">
+                            <!-- Slide 1 -->
+                            <div class="testimonial-card">
+                                <div class="testimonial-card-inner">
+                                    <div class="testimonial-stars">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                    </div>
+                                    <blockquote>"Britol Group transformed our office! The team was professional,
+                                        thorough and
+                                        left everything sparkling. We've been using them for over two years now and
+                                        wouldn't
+                                        switch for anything."</blockquote>
+                                    <div class="testimonial-author">
+                                        <div class="testimonial-author-avatar">SR</div>
+                                        <div class="testimonial-author-info">
+                                            <h4>Sarah Richardson</h4>
+                                            <p>Office Manager, Melbourne CBD</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 2 -->
+                            <div class="testimonial-card">
+                                <div class="testimonial-card-inner">
+                                    <div class="testimonial-stars">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                    </div>
+                                    <blockquote>"The medical cleaning service is top-notch. They understand the strict
+                                        hygiene
+                                        standards we need and always deliver. Reliable, friendly and competitively
+                                        priced."
+                                    </blockquote>
+                                    <div class="testimonial-author">
+                                        <div class="testimonial-author-avatar">DM</div>
+                                        <div class="testimonial-author-info">
+                                            <h4>Dr. Michael Tan</h4>
+                                            <p>Director, Southbank Medical Centre</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 3 -->
+                            <div class="testimonial-card">
+                                <div class="testimonial-card-inner">
+                                    <div class="testimonial-stars">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                    </div>
+                                    <blockquote>"We were blown away by their carpet cleaning service. Stains we thought
+                                        were
+                                        permanent are completely gone. The kids love the fresh, clean playrooms!"
+                                    </blockquote>
+                                    <div class="testimonial-author">
+                                        <div class="testimonial-author-avatar">JL</div>
+                                        <div class="testimonial-author-info">
+                                            <h4>Jessica Lee</h4>
+                                            <p>Childcare Owner, Richmond</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonials-dots">
+                            <button class="dot active" aria-label="Slide 1"></button>
+                            <button class="dot" aria-label="Slide 2"></button>
+                            <button class="dot" aria-label="Slide 3"></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ═══ About Us ═══ -->
+            <section class="about" id="about">
+                <div class="container">
+                    <div class="about-grid">
+                        <div class="about-image">
+                            <img src="images/service vehicle  with logo.png" alt="Britol Group Team" loading="lazy" />
+                            <div class="experience-badge">
+                                <span class="number" data-count="12">0+</span>
+                                <span class="label">Years Experience</span>
+                            </div>
+                        </div>
+                        <div class="about-content">
+                            <div class="section-tag">🌿 Who We Are</div>
+                            <h2>Making Spaces <span class="accent">Shine</span> Across South East Melbourne Since 2014
+                            </h2>
+                            <p>At Britol Group, we're your trusted eco-friendly cleaning partner in South East
+                                Melbourne. Serving Dandenong, Pakenham, Narre Warren, Cranbourne, Berwick, Frankston and
+                                surrounding areas with professional, sustainable cleaning solutions.</p>
+                            <p>With 12 years of experience in the cleaning industry, we understand that affordability
+                                should never compromise quality or environmental responsibility. Our eco-friendly
+                                approach delivers top-tier cleaning at competitive prices.</p>
+                            <p>From offices to medical centres, childcare facilities to retail spaces, we bring our
+                                professional team and proven expertise to every project across South East Melbourne.</p>
+                            <div class="about-values">
+                                <div class="about-value">
+                                    <div class="value-icon">✔️</div>
+                                    Trusted & Reliable
+                                </div>
+                                <div class="about-value">
+                                    <div class="value-icon">💰</div>
+                                    Competitive Pricing
+                                </div>
+                                <div class="about-value">
+                                    <div class="value-icon">🌱</div>
+                                    Eco-Friendly Products
+                                </div>
+                                <div class="about-value">
+                                    <div class="value-icon">⏰</div>
+                                    Flexible Scheduling
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <!-- Slide 2 -->
-                    <div class="testimonial-card">
-                        <div class="testimonial-card-inner">
-                            <div class="testimonial-stars">
-                                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                            </div>
-                            <blockquote>"The medical cleaning service is top-notch. They understand the strict hygiene
-                                standards we need and always deliver. Reliable, friendly and competitively priced."
-                            </blockquote>
-                            <div class="testimonial-author">
-                                <div class="testimonial-author-avatar">DM</div>
-                                <div class="testimonial-author-info">
-                                    <h4>Dr. Michael Tan</h4>
-                                    <p>Director, Southbank Medical Centre</p>
+                </div>
+            </section>
+
+            <!-- ═══ Stats Section ═══ -->
+            <section class="stats-section">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="12">0</div>
+                            <div class="stat-plus">+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="99">0</div>
+                            <div class="stat-percent">%</div>
+                            <div class="stat-label">Satisfaction Rate</div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="50">0</div>
+                            <div class="stat-plus">+</div>
+                            <div class="stat-label">Happy Customers</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ═══ Contact Section ═══ -->
+            <section class="contact" id="contact">
+                <div class="container">
+                    <div class="section-heading">
+                        <div class="section-tag">📞 Contact South East Melbourne Cleaners</div>
+                        <h2>Get a Free <span class="accent">Quote Today</span></h2>
+                        <p>Serving Dandenong, Pakenham, Narre Warren, Cranbourne, Berwick, Frankston and surrounding
+                            areas with professional, eco-friendly cleaning services.</p>
+                    </div>
+                    <div class="contact-grid">
+                        <!-- Contact Info -->
+                        <div class="contact-info">
+                            <h3>Britol Group — South East Melbourne Cleaners</h3>
+                            <p>Professional, eco-friendly cleaning services across South East Melbourne. Free quotes for
+                                Dandenong, Pakenham, Narre Warren, Cranbourne, Berwick, Frankston and surrounding areas.
+                            </p>
+
+                            <div class="contact-detail">
+                                <div class="icon">📍</div>
+                                <div>
+                                    <h4>Service Area</h4>
+                                    <p>South East Melbourne: Dandenong, Pakenham, Narre Warren, Cranbourne, Berwick,
+                                        Frankston & surrounding suburbs</p>
                                 </div>
                             </div>
-                        </div>
-                    </div>
-                    <!-- Slide 3 -->
-                    <div class="testimonial-card">
-                        <div class="testimonial-card-inner">
-                            <div class="testimonial-stars">
-                                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                            </div>
-                            <blockquote>"We were blown away by their carpet cleaning service. Stains we thought were
-                                permanent are completely gone. The kids love the fresh, clean playrooms!"</blockquote>
-                            <div class="testimonial-author">
-                                <div class="testimonial-author-avatar">JL</div>
-                                <div class="testimonial-author-info">
-                                    <h4>Jessica Lee</h4>
-                                    <p>Childcare Owner, Richmond</p>
+
+                            <div class="contact-detail">
+                                <div class="icon">📞</div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <a href="tel:+61468622786">+61 468 622 786</a>
                                 </div>
                             </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonials-dots">
-                    <button class="dot active" aria-label="Slide 1"></button>
-                    <button class="dot" aria-label="Slide 2"></button>
-                    <button class="dot" aria-label="Slide 3"></button>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- ═══ About Us ═══ -->
-    <section class="about" id="about">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-image">
-                    <img src="images/service vehicle  with logo.png" alt="Britol Group Team" loading="lazy" />
-                    <div class="experience-badge">
-                        <span class="number" data-count="12">0+</span>
-                        <span class="label">Years Experience</span>
-                    </div>
-                </div>
-                <div class="about-content">
-                    <div class="section-tag">🌿 Who We Are</div>
-                    <h2>Making Spaces <span class="accent">Shine</span> Across South East Melbourne Since 2014</h2>
-                    <p>At Britol Group, we're your trusted eco-friendly cleaning partner in South East Melbourne. Serving Dandenong, Pakenham, Narre Warren, Cranbourne, Berwick, Frankston and surrounding areas with professional, sustainable cleaning solutions.</p>
-                    <p>With 12 years of experience in the cleaning industry, we understand that affordability should never compromise quality or environmental responsibility. Our eco-friendly approach delivers top-tier cleaning at competitive prices.</p>
-                    <p>From offices to medical centres, childcare facilities to retail spaces, we bring our professional team and proven expertise to every project across South East Melbourne.</p>
-                    <div class="about-values">
-                        <div class="about-value">
-                            <div class="value-icon">✔️</div>
-                            Trusted & Reliable
-                        </div>
-                        <div class="about-value">
-                            <div class="value-icon">💰</div>
-                            Competitive Pricing
-                        </div>
-                        <div class="about-value">
-                            <div class="value-icon">🌱</div>
-                            Eco-Friendly Products
-                        </div>
-                        <div class="about-value">
-                            <div class="value-icon">⏰</div>
-                            Flexible Scheduling
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ═══ Stats Section ═══ -->
-    <section class="stats-section">
-        <div class="container">
-            <div class="stats-grid">
-                <div class="stat-card">
-                    <div class="stat-number" data-target="12">0</div>
-                    <div class="stat-plus">+</div>
-                    <div class="stat-label">Years Experience</div>
-                </div>
-                <div class="stat-card">
-                    <div class="stat-number" data-target="99">0</div>
-                    <div class="stat-percent">%</div>
-                    <div class="stat-label">Satisfaction Rate</div>
-                </div>
-                
-                <div class="stat-card">
-                    <div class="stat-number" data-target="50">0</div>
-                    <div class="stat-plus">+</div>
-                    <div class="stat-label">Happy Customers</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ═══ Contact Section ═══ -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <div class="section-heading">
-                <div class="section-tag">📞 Contact South East Melbourne Cleaners</div>
-                <h2>Get a Free <span class="accent">Quote Today</span></h2>
-                <p>Serving Dandenong, Pakenham, Narre Warren, Cranbourne, Berwick, Frankston and surrounding areas with professional, eco-friendly cleaning services.</p>
-            </div>
-            <div class="contact-grid">
-                <!-- Contact Info -->
-                <div class="contact-info">
-                    <h3>Britol Group — South East Melbourne Cleaners</h3>
-                    <p>Professional, eco-friendly cleaning services across South East Melbourne. Free quotes for Dandenong, Pakenham, Narre Warren, Cranbourne, Berwick, Frankston and surrounding areas.</p>
-
-                    <div class="contact-detail">
-                        <div class="icon">📍</div>
-                        <div>
-                            <h4>Service Area</h4>
-                            <p>South East Melbourne: Dandenong, Pakenham, Narre Warren, Cranbourne, Berwick, Frankston & surrounding suburbs</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-detail">
-                        <div class="icon">📞</div>
-                        <div>
-                            <h4>Phone</h4>
-                            <a href="tel:0405585405">0405 585 405</a>
-                        </div>
-                    </div>
-
-                    <div class="contact-detail">
-                        <div class="icon">✉️</div>
-                        <div>
-                            <h4>Email</h4>
-                            <a href="mailto:info@britolgroup.com.au">info@britolgroup.com.au</a>
-                        </div>
-                    </div>
-
-                    <div class="contact-detail">
-                        <div class="icon">🕗</div>
-                        <div>
-                            <h4>Business Hours</h4>
-                            <p>Monday – Friday: 08:00 AM – 05:00 PM</p>
-                            <p>Open today</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-map">
-                        <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d403187.05441941006!2d144.489!3d-37.8136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad646b5d2ba4df7%3A0x4045675218ccd90!2sMelbourne%20VIC%2C%20Australia!5e0!3m2!1sen!2slk!4v1710000000000"
-                            allowfullscreen="" loading="lazy" title="Britol Group Location"></iframe>
-                    </div>
-                </div>
-
-                <!-- Quote Form -->
-                <div class="contact-form-wrapper">
-                    <form class="contact-form" id="quoteForm">
-                        <h3>Get a Free Eco-Friendly Cleaning Quote</h3>
-                        <p>For Dandenong, Pakenham, Narre Warren, Frankston & South East Melbourne. We'll respond within 24 hours.</p>
-
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="quoteName">Full Name *</label>
-                                <input type="text" id="quoteName" placeholder="John Smith" required />
+                            <div class="contact-detail">
+                                <div class="icon">✉️</div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:info@britolgroup.com.au">info@britolgroup.com.au</a>
+                                </div>
                             </div>
-                            <div class="form-group">
-                                <label for="quoteEmail">Email Address *</label>
-                                <input type="email" id="quoteEmail" placeholder="john@example.com" required />
+
+                            <div class="contact-detail">
+                                <div class="icon">🕗</div>
+                                <div>
+                                    <h4>Business Hours</h4>
+                                    <p>Monday – Friday: 08:00 AM – 05:00 PM</p>
+                                    <p>Open today</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-map">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d403187.05441941006!2d144.489!3d-37.8136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad646b5d2ba4df7%3A0x4045675218ccd90!2sMelbourne%20VIC%2C%20Australia!5e0!3m2!1sen!2slk!4v1710000000000"
+                                    allowfullscreen="" loading="lazy" title="Britol Group Location"></iframe>
                             </div>
                         </div>
 
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="quotePhone">Phone Number *</label>
-                                <input type="tel" id="quotePhone" placeholder="0400 000 000" required />
+                        <!-- Quote Form -->
+                        <div class="contact-form-wrapper">
+                            <form class="contact-form" id="quoteForm">
+                                <h3>Get a Free Eco-Friendly Cleaning Quote</h3>
+                                <p>For Dandenong, Pakenham, Narre Warren, Frankston & South East Melbourne. We'll
+                                    respond within 24 hours.</p>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="quoteName">Full Name *</label>
+                                        <input type="text" id="quoteName" placeholder="John Smith" required />
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="quoteEmail">Email Address *</label>
+                                        <input type="email" id="quoteEmail" placeholder="john@example.com" required />
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="quotePhone">Phone Number *</label>
+                                        <input type="tel" id="quotePhone" placeholder="0400 000 000" required />
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="quoteService">Service Needed</label>
+                                        <select id="quoteService">
+                                            <option value="">Select a service</option>
+                                            <option value="office">Office Cleaning</option>
+                                            <option value="medical">Medical Centre Cleaning</option>
+                                            <option value="carpet">Carpet Cleaning</option>
+                                            <option value="strata">Body Corporate & Strata</option>
+                                            <option value="childcare">Childcare Centre Cleaning</option>
+                                            <option value="retail">Retail & Common Area</option>
+                                            <option value="gardening">Lawn Care & Garden Maintenance</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="quoteMessage">Message</label>
+                                    <textarea id="quoteMessage"
+                                        placeholder="Tell us about your cleaning needs..."></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary">
+                                    💬 Request Quote via WhatsApp
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ═══ Mailing List ═══ -->
+            <section class="mailing-list">
+                <div class="container">
+                    <div class="mailing-content">
+                        <h2>Join South East Melbourne's Eco-Conscious Businesses</h2>
+                        <p>Get updates on professional cleaning tips, eco-friendly practices, and exclusive South East
+                            Melbourne cleaning offers.</p>
+                        <form class="mailing-form" id="mailingForm">
+                            <input type="email" placeholder="Enter your email address" required />
+                            <button type="submit" class="btn">Subscribe →</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ═══ Footer ═══ -->
+            <footer class="footer">
+                <div class="container">
+                    <div class="footer-grid">
+                        <div class="footer-brand">
+                            <a href="#home" class="nav-logo">
+                                <img src="images/logo.png" alt="Britol Group" loading="eager" />
+                                <span>Britol Group</span>
+                            </a>
+                            <p>Professional eco-friendly cleaning services for South East Melbourne. Serving Dandenong,
+                                Pakenham, Narre Warren, Cranbourne, Berwick, Frankston & surrounding areas. 12+ years of
+                                trusted experience with a commitment to quality, sustainability, and competitive
+                                pricing.</p>
+                        </div>
+
+                        <div>
+                            <h4>Quick Links</h4>
+                            <div class="footer-links">
+                                <a href="#home">Home</a>
+                                <a href="#services">Services</a>
+                                <a href="#gallery">Our Gallery</a>
+                                <a href="#about">About Us</a>
+                                <a href="#contact">Contact Us</a>
                             </div>
-                            <div class="form-group">
-                                <label for="quoteService">Service Needed</label>
-                                <select id="quoteService">
-                                    <option value="">Select a service</option>
-                                    <option value="office">Office Cleaning</option>
-                                    <option value="medical">Medical Centre Cleaning</option>
-                                    <option value="carpet">Carpet Cleaning</option>
-                                    <option value="strata">Body Corporate & Strata</option>
-                                    <option value="childcare">Childcare Centre Cleaning</option>
-                                    <option value="retail">Retail & Common Area</option>
-                                    <option value="gardening">Lawn Care & Garden Maintenance</option>
+                        </div>
+
+                        <div>
+                            <h4>Services</h4>
+                            <div class="footer-links">
+                                <a href="#services">Office Cleaning</a>
+                                <a href="#services">Medical Centre</a>
+                                <a href="#services">Carpet Cleaning</a>
+                                <a href="#services">Body Corporate</a>
+                                <a href="#services">Childcare Centre</a>
+                                <a href="/solar-panel-cleaning-melbourne/">Solar Panel Cleaning</a>
+                                <a href="/gutter-cleaning-melbourne/">Gutter Cleaning</a>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4>Contact Info</h4>
+                            <div class="footer-contact-item">📍 South East Melbourne, Victoria, Australia</div>
+                            <div class="footer-contact-item">Service areas: Dandenong, Pakenham, Narre Warren, Frankston
+                                & surrounding suburbs</div>
+                            <div class="footer-contact-item">📞 <a href="tel:+61468622786">+61 468 622 786</a></div>
+                            <div class="footer-contact-item">✉️ <a
+                                    href="mailto:info@britolgroup.com.au">info@britolgroup.com.au</a></div>
+                            <div class="footer-contact-item">🕗 Mon–Fri: 8AM – 5PM</div>
+                        </div>
+                    </div>
+
+                    <div class="footer-bottom">
+                        &copy; 2026 Britol Group Pty Ltd. All rights reserved. &nbsp;|&nbsp; Professional Cleaning
+                        Services, South East Melbourne, Victoria, Australia
+                    </div>
+                </div>
+            </footer>
+
+            <!-- Back to Top Button -->
+            <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+
+            <!-- ═══════════════════════════════════════════════
+         SCHEDULING MODAL
+         Data sourced from Britol Group PDF quote sheets
+    ════════════════════════════════════════════════ -->
+            <div id="schedulingModalOverlay" role="dialog" aria-modal="true" aria-labelledby="smTitle">
+
+                <div id="schedulingModal">
+
+                    <!-- Header -->
+                    <div class="sm-header">
+                        <div class="sm-header-left">
+                            <div class="sm-header-icon">🗓️</div>
+                            <div>
+                                <h2 id="smTitle">Schedule a Cleaning</h2>
+                            </div>
+                        </div>
+                        <div style="display:flex;align-items:center;gap:12px;">
+                            <span class="sm-subtitle">Britol Group Pty Ltd</span>
+                            <button class="sm-close" onclick="closeSchedulingModal()"
+                                aria-label="Close modal">✕</button>
+                        </div>
+                    </div>
+
+                    <!-- Step Tabs -->
+                    <div class="sm-tabs">
+                        <div class="sm-tab active" id="smTab1">1 — Service type</div>
+                        <div class="sm-tab" id="smTab2">2 — Schedule</div>
+                        <div class="sm-tab" id="smTab3">3 — Your details</div>
+                        <div class="sm-tab" id="smTab4">4 — Confirm</div>
+                    </div>
+
+                    <!-- ── Step 1: Service Type ── -->
+                    <div class="sm-panel active" id="smStep1">
+                        <p style="font-size:13px;color:#666;margin:0 0 14px;">Select the type of service you need:</p>
+
+                        <div class="sm-svc-grid">
+                            <div class="sm-svc-card selected" data-svc="office">
+                                <div class="svc-emoji">🏢</div>
+                                <div class="svc-name">Office Cleaning</div>
+                                <div class="svc-price">2× weekly · $200/wk excl. GST</div>
+                            </div>
+                            <div class="sm-svc-card" data-svc="bodycorp">
+                                <div class="svc-emoji">🏘️</div>
+                                <div class="svc-name">Body Corporate &amp; Strata</div>
+                                <div class="svc-price">2× weekly · $200/wk excl. GST</div>
+                            </div>
+                            <div class="sm-svc-card" data-svc="medical">
+                                <div class="svc-emoji">🏥</div>
+                                <div class="svc-name">Medical Centre</div>
+                                <div class="svc-price">Custom schedule · quote on request</div>
+                            </div>
+                            <div class="sm-svc-card" data-svc="restaurant">
+                                <div class="svc-emoji">🍽️</div>
+                                <div class="svc-name">Restaurant / Café</div>
+                                <div class="svc-price">Custom schedule · quote on request</div>
+                            </div>
+                            <div class="sm-svc-card" data-svc="carpet">
+                                <div class="svc-emoji">🧹</div>
+                                <div class="svc-name">Carpet Cleaning</div>
+                                <div class="svc-price">One-off or regular · quote on request</div>
+                            </div>
+                            <div class="sm-svc-card" data-svc="childcare">
+                                <div class="svc-emoji">🧒</div>
+                                <div class="svc-name">Childcare Centre</div>
+                                <div class="svc-price">Daily or weekly · quote on request</div>
+                            </div>
+                            <div class="sm-svc-card" data-svc="gardening">
+                                <div class="svc-emoji">🌱</div>
+                                <div class="svc-name">Lawn Care &amp; Garden</div>
+                                <div class="svc-price">One-off or regular · quote on request</div>
+                            </div>
+                            <div class="sm-svc-card" data-svc="solar">
+                                <div class="svc-emoji">☀️</div>
+                                <div class="svc-name">Solar Panel Cleaning</div>
+                                <div class="svc-price">NEW · quote on request</div>
+                            </div>
+                            <div class="sm-svc-card" data-svc="gutter">
+                                <div class="svc-emoji">🏠</div>
+                                <div class="svc-name">Gutter Cleaning</div>
+                                <div class="svc-price">NEW · quote on request</div>
+                            </div>
+                            <div class="sm-svc-card" data-svc="birdproofing">
+                                <div class="svc-emoji">🐦</div>
+                                <div class="svc-name">Solar Bird Proofing</div>
+                                <div class="svc-price">NEW · quote on request</div>
+                            </div>
+                        </div>
+
+                        <!-- Scope of works preview (updates on selection) -->
+                        <div class="sm-scope">
+                            <div class="sm-scope-title">Scope of works included:</div>
+                            <div class="sm-scope-list" id="smScopeList"></div>
+                        </div>
+
+                        <div class="sm-footer" style="padding-top:18px;">
+                            <span></span>
+                            <button class="sm-btn-next" onclick="smGoStep(2)">Next →</button>
+                        </div>
+                    </div>
+
+                    <!-- ── Step 2: Schedule ── -->
+                    <div class="sm-panel" id="smStep2">
+                        <p style="font-size:13px;color:#666;margin:0 0 14px;">Choose your preferred cleaning schedule:
+                        </p>
+
+                        <div class="sm-form-row">
+                            <div class="sm-form-group">
+                                <label for="smFreq">Frequency</label>
+                                <select id="smFreq">
+                                    <option value="2x">2 times per week (recommended)</option>
+                                    <option value="3x">3 times per week</option>
+                                    <option value="daily">Daily</option>
+                                    <option value="weekly">Once per week</option>
+                                    <option value="fortnightly">Fortnightly</option>
+                                    <option value="oneoff">One-off clean</option>
+                                </select>
+                            </div>
+                            <div class="sm-form-group">
+                                <label for="smDays">Preferred days</label>
+                                <select id="smDays">
+                                    <option value="Sunday">Sunday</option>
+                                    <option value="Monday">Monday</option>
+                                    <option value="Tuesday">Tuesday</option>
+                                    <option value="Wednesday">Wednesday</option>
+                                    <option value="Thursday">Thursday</option>
+                                    <option value="Friday">Friday</option>
+                                    <option value="Saturday">Saturday</option>
+
                                 </select>
                             </div>
                         </div>
 
-                        <div class="form-group">
-                            <label for="quoteMessage">Message</label>
-                            <textarea id="quoteMessage" placeholder="Tell us about your cleaning needs..."></textarea>
+                        <div class="sm-form-row">
+                            <div class="sm-form-group">
+                                <label for="smStartDate">Start date</label>
+                                <input type="date" id="smStartDate" />
+                            </div>
+                            <div class="sm-form-group">
+                                <label for="smTime">Preferred time</label>
+                                <select id="smTime">
+                                    <option value="tbc">To be confirmed</option>
+                                    <option value="morning">Morning (6am – 9am)</option>
+                                    <option value="business">Business hours (9am – 5pm)</option>
+                                    <option value="evening">Evening (5pm – 8pm)</option>
+                                    <option value="weekend">Weekend (flexible)</option>
+                                </select>
+                            </div>
                         </div>
 
-                        <button type="submit" class="btn btn-primary">
-                            💬 Request Quote via WhatsApp
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
+                        <div class="sm-info-bar">
+                            Coverage: <strong>All common / listed areas</strong> &nbsp;·&nbsp;
+                            Pricing excludes GST &nbsp;·&nbsp;
+                            <strong>$100 per clean</strong>
+                        </div>
 
-    <!-- ═══ Mailing List ═══ -->
-    <section class="mailing-list">
-        <div class="container">
-            <div class="mailing-content">
-                <h2>Join South East Melbourne's Eco-Conscious Businesses</h2>
-                <p>Get updates on professional cleaning tips, eco-friendly practices, and exclusive South East Melbourne cleaning offers.</p>
-                <form class="mailing-form" id="mailingForm">
-                    <input type="email" placeholder="Enter your email address" required />
-                    <button type="submit" class="btn">Subscribe →</button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- ═══ Footer ═══ -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="#home" class="nav-logo">
-                        <img src="images/logo.png" alt="Britol Group" loading="eager" />
-                        <span>Britol Group</span>
-                    </a>
-                    <p>Professional eco-friendly cleaning services for South East Melbourne. Serving Dandenong, Pakenham, Narre Warren, Cranbourne, Berwick, Frankston & surrounding areas. 12+ years of trusted experience with a commitment to quality, sustainability, and competitive pricing.</p>
-                </div>
-
-                <div>
-                    <h4>Quick Links</h4>
-                    <div class="footer-links">
-                        <a href="#home">Home</a>
-                        <a href="#services">Services</a>
-                        <a href="#gallery">Our Gallery</a>
-                        <a href="#about">About Us</a>
-                        <a href="#contact">Contact Us</a>
+                        <div class="sm-footer">
+                            <button class="sm-btn-back" onclick="smGoStep(1)">← Back</button>
+                            <button class="sm-btn-next" onclick="smGoStep(3)">Next →</button>
+                        </div>
                     </div>
-                </div>
 
-                <div>
-                    <h4>Services</h4>
-                    <div class="footer-links">
-                        <a href="#services">Office Cleaning</a>
-                        <a href="#services">Medical Centre</a>
-                        <a href="#services">Carpet Cleaning</a>
-                        <a href="#services">Body Corporate</a>
-                        <a href="#services">Childcare Centre</a>
-                        <a href="#services">Retail Cleaning</a>
+                    <!-- ── Step 3: Client Details ── -->
+                    <div class="sm-panel" id="smStep3">
+                        <p style="font-size:13px;color:#666;margin:0 0 14px;">Tell us about yourself and your site:</p>
+
+                        <div class="sm-form-row">
+                            <div class="sm-form-group">
+                                <label for="smName">Full name *</label>
+                                <input type="text" id="smName" placeholder="John Smith" />
+                            </div>
+                            <div class="sm-form-group">
+                                <label for="smPhone">Phone *</label>
+                                <input type="tel" id="smPhone" placeholder="0400 000 000" />
+                            </div>
+                        </div>
+
+                        <div class="sm-form-row">
+                            <div class="sm-form-group">
+                                <label for="smEmail">Email *</label>
+                                <input type="email" id="smEmail" placeholder="john@example.com" />
+                            </div>
+                            <div class="sm-form-group">
+                                <label for="smAddress">Site address</label>
+                                <input type="text" id="smAddress" placeholder="Melbourne, VIC" />
+                            </div>
+                        </div>
+
+                        <div class="sm-form-group" style="margin-bottom:16px;">
+                            <label for="smNotes">Additional notes</label>
+                            <textarea id="smNotes"
+                                placeholder="Access instructions, special requirements, areas of concern..."></textarea>
+                        </div>
+
+                        <div class="sm-footer">
+                            <button class="sm-btn-back" onclick="smGoStep(2)">← Back</button>
+                            <button class="sm-btn-next" onclick="smGoStep(4)">Review →</button>
+                        </div>
                     </div>
-                </div>
 
-                <div>
-                    <h4>Contact Info</h4>
-                    <div class="footer-contact-item">📍 South East Melbourne, Victoria, Australia</div>
-                    <div class="footer-contact-item">Service areas: Dandenong, Pakenham, Narre Warren, Frankston & surrounding suburbs</div>
-                    <div class="footer-contact-item">📞 <a href="tel:0405585405">0405 585 405</a></div>
-                    <div class="footer-contact-item">✉️ <a
-                            href="mailto:info@britolgroup.com.au">info@britolgroup.com.au</a></div>
-                    <div class="footer-contact-item">🕗 Mon–Fri: 8AM – 5PM</div>
-                </div>
-            </div>
+                    <!-- ── Step 4: Confirm ── -->
+                    <div class="sm-panel" id="smStep4">
+                        <p style="font-size:13px;color:#666;margin:0 0 14px;">Review your booking summary before
+                            submitting:</p>
 
-            <div class="footer-bottom">
-                &copy; 2026 Britol Group Pty Ltd. All rights reserved. &nbsp;|&nbsp; Professional Cleaning Services, South East Melbourne, Victoria, Australia
-            </div>
-        </div>
-    </footer>
+                        <div class="sm-summary" id="smSummary"></div>
 
-    <!-- Back to Top Button -->
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+                        <div class="sm-disclaimer">
+                            By submitting, you agree to be contacted by Britol Group Pty Ltd to confirm your booking.
+                            All prices exclude GST. Private apartments and restricted areas are not included in scope.
+                        </div>
 
-
-    <!-- ═══════════════════════════════════════════════
-         SCHEDULING MODAL
-         Data sourced from Britol Group PDF quote sheets
-    ════════════════════════════════════════════════ -->
-    <div id="schedulingModalOverlay" role="dialog" aria-modal="true" aria-labelledby="smTitle">
-
-        <div id="schedulingModal">
-
-            <!-- Header -->
-            <div class="sm-header">
-                <div class="sm-header-left">
-                    <div class="sm-header-icon">🗓️</div>
-                    <div>
-                        <h2 id="smTitle">Schedule a Cleaning</h2>
+                        <div class="sm-footer">
+                            <button class="sm-btn-back" onclick="smGoStep(3)">← Back</button>
+                            <button class="sm-btn-submit" id="smSubmitBtn" onclick="smSubmit()">✔ Confirm
+                                Booking</button>
+                        </div>
                     </div>
-                </div>
-                <div style="display:flex;align-items:center;gap:12px;">
-                    <span class="sm-subtitle">Britol Group Pty Ltd</span>
-                    <button class="sm-close" onclick="closeSchedulingModal()" aria-label="Close modal">✕</button>
-                </div>
-            </div>
 
-            <!-- Step Tabs -->
-            <div class="sm-tabs">
-                <div class="sm-tab active" id="smTab1">1 — Service type</div>
-                <div class="sm-tab" id="smTab2">2 — Schedule</div>
-                <div class="sm-tab" id="smTab3">3 — Your details</div>
-                <div class="sm-tab" id="smTab4">4 — Confirm</div>
-            </div>
-
-            <!-- ── Step 1: Service Type ── -->
-            <div class="sm-panel active" id="smStep1">
-                <p style="font-size:13px;color:#666;margin:0 0 14px;">Select the type of service you need:</p>
-
-                <div class="sm-svc-grid">
-                    <div class="sm-svc-card selected" data-svc="office">
-                        <div class="svc-emoji">🏢</div>
-                        <div class="svc-name">Office Cleaning</div>
-                        <div class="svc-price">2× weekly · $200/wk excl. GST</div>
+                    <!-- ── Step 5: Success ── -->
+                    <div class="sm-panel" id="smStep5">
+                        <div class="sm-success">
+                            <div class="sm-success-icon">
+                                <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+                                    <path d="M5 13.5l5.5 5.5L21 8" stroke="#1a3a5c" stroke-width="2.2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <h3>Booking request sent!</h3>
+                            <p>The Britol Group team will contact you within 24 hours to confirm your cleaning schedule.
+                            </p>
+                            <div class="sm-success-contact">
+                                📞 <a href="tel:+61468622786" style="color:#1a3a5c;">+61 468 622 786</a>
+                                &nbsp;&nbsp;·&nbsp;&nbsp;
+                                ✉️ <a href="mailto:info@britolgroup.com.au"
+                                    style="color:#1a3a5c;">info@britolgroup.com.au</a>
+                            </div>
+                            <br><br>
+                            <button class="sm-btn-next" onclick="closeSchedulingModal()">Close</button>
+                        </div>
                     </div>
-                    <div class="sm-svc-card" data-svc="bodycorp">
-                        <div class="svc-emoji">🏘️</div>
-                        <div class="svc-name">Body Corporate &amp; Strata</div>
-                        <div class="svc-price">2× weekly · $200/wk excl. GST</div>
-                    </div>
-                    <div class="sm-svc-card" data-svc="medical">
-                        <div class="svc-emoji">🏥</div>
-                        <div class="svc-name">Medical Centre</div>
-                        <div class="svc-price">Custom schedule · quote on request</div>
-                    </div>
-                    <div class="sm-svc-card" data-svc="restaurant">
-                        <div class="svc-emoji">🍽️</div>
-                        <div class="svc-name">Restaurant / Café</div>
-                        <div class="svc-price">Custom schedule · quote on request</div>
-                    </div>
-                    <div class="sm-svc-card" data-svc="carpet">
-                        <div class="svc-emoji">🧹</div>
-                        <div class="svc-name">Carpet Cleaning</div>
-                        <div class="svc-price">One-off or regular · quote on request</div>
-                    </div>
-                    <div class="sm-svc-card" data-svc="childcare">
-                        <div class="svc-emoji">🧒</div>
-                        <div class="svc-name">Childcare Centre</div>
-                        <div class="svc-price">Daily or weekly · quote on request</div>
-                    </div>
-                    <div class="sm-svc-card" data-svc="gardening">
-                        <div class="svc-emoji">🌱</div>
-                        <div class="svc-name">Lawn Care &amp; Garden</div>
-                        <div class="svc-price">One-off or regular · quote on request</div>
-                    </div>
-                </div>
 
-                <!-- Scope of works preview (updates on selection) -->
-                <div class="sm-scope">
-                    <div class="sm-scope-title">Scope of works included:</div>
-                    <div class="sm-scope-list" id="smScopeList"></div>
-                </div>
-
-                <div class="sm-footer" style="padding-top:18px;">
-                    <span></span>
-                    <button class="sm-btn-next" onclick="smGoStep(2)">Next →</button>
-                </div>
-            </div>
-
-            <!-- ── Step 2: Schedule ── -->
-            <div class="sm-panel" id="smStep2">
-                <p style="font-size:13px;color:#666;margin:0 0 14px;">Choose your preferred cleaning schedule:</p>
-
-                <div class="sm-form-row">
-                    <div class="sm-form-group">
-                        <label for="smFreq">Frequency</label>
-                        <select id="smFreq">
-                            <option value="2x">2 times per week (recommended)</option>
-                            <option value="3x">3 times per week</option>
-                            <option value="daily">Daily</option>
-                            <option value="weekly">Once per week</option>
-                            <option value="fortnightly">Fortnightly</option>
-                            <option value="oneoff">One-off clean</option>
-                        </select>
-                    </div>
-                    <div class="sm-form-group">
-                        <label for="smDays">Preferred days</label>
-                        <select id="smDays">
-                            <option value="Sunday">Sunday</option>
-                            <option value="Monday">Monday</option>
-                            <option value="Tuesday">Tuesday</option>
-                            <option value="Wednesday">Wednesday</option>
-                            <option value="Thursday">Thursday</option>
-                            <option value="Friday">Friday</option>
-                            <option value="Saturday">Saturday</option>
-
-                        </select>
-                    </div>
-                </div>
-
-                <div class="sm-form-row">
-                    <div class="sm-form-group">
-                        <label for="smStartDate">Start date</label>
-                        <input type="date" id="smStartDate" />
-                    </div>
-                    <div class="sm-form-group">
-                        <label for="smTime">Preferred time</label>
-                        <select id="smTime">
-                            <option value="tbc">To be confirmed</option>
-                            <option value="morning">Morning (6am – 9am)</option>
-                            <option value="business">Business hours (9am – 5pm)</option>
-                            <option value="evening">Evening (5pm – 8pm)</option>
-                            <option value="weekend">Weekend (flexible)</option>
-                        </select>
-                    </div>
-                </div>
-
-                <div class="sm-info-bar">
-                    Coverage: <strong>All common / listed areas</strong> &nbsp;·&nbsp;
-                    Pricing excludes GST &nbsp;·&nbsp;
-                    <strong>$100 per clean</strong>
-                </div>
-
-                <div class="sm-footer">
-                    <button class="sm-btn-back" onclick="smGoStep(1)">← Back</button>
-                    <button class="sm-btn-next" onclick="smGoStep(3)">Next →</button>
-                </div>
-            </div>
-
-            <!-- ── Step 3: Client Details ── -->
-            <div class="sm-panel" id="smStep3">
-                <p style="font-size:13px;color:#666;margin:0 0 14px;">Tell us about yourself and your site:</p>
-
-                <div class="sm-form-row">
-                    <div class="sm-form-group">
-                        <label for="smName">Full name *</label>
-                        <input type="text" id="smName" placeholder="John Smith" />
-                    </div>
-                    <div class="sm-form-group">
-                        <label for="smPhone">Phone *</label>
-                        <input type="tel" id="smPhone" placeholder="0400 000 000" />
-                    </div>
-                </div>
-
-                <div class="sm-form-row">
-                    <div class="sm-form-group">
-                        <label for="smEmail">Email *</label>
-                        <input type="email" id="smEmail" placeholder="john@example.com" />
-                    </div>
-                    <div class="sm-form-group">
-                        <label for="smAddress">Site address</label>
-                        <input type="text" id="smAddress" placeholder="Melbourne, VIC" />
-                    </div>
-                </div>
-
-                <div class="sm-form-group" style="margin-bottom:16px;">
-                    <label for="smNotes">Additional notes</label>
-                    <textarea id="smNotes" placeholder="Access instructions, special requirements, areas of concern..."></textarea>
-                </div>
-
-                <div class="sm-footer">
-                    <button class="sm-btn-back" onclick="smGoStep(2)">← Back</button>
-                    <button class="sm-btn-next" onclick="smGoStep(4)">Review →</button>
-                </div>
-            </div>
-
-            <!-- ── Step 4: Confirm ── -->
-            <div class="sm-panel" id="smStep4">
-                <p style="font-size:13px;color:#666;margin:0 0 14px;">Review your booking summary before submitting:</p>
-
-                <div class="sm-summary" id="smSummary"></div>
-
-                <div class="sm-disclaimer">
-                    By submitting, you agree to be contacted by Britol Group Pty Ltd to confirm your booking.
-                    All prices exclude GST. Private apartments and restricted areas are not included in scope.
-                </div>
-
-                <div class="sm-footer">
-                    <button class="sm-btn-back" onclick="smGoStep(3)">← Back</button>
-                    <button class="sm-btn-submit" id="smSubmitBtn" onclick="smSubmit()">✔ Confirm Booking</button>
-                </div>
-            </div>
-
-            <!-- ── Step 5: Success ── -->
-            <div class="sm-panel" id="smStep5">
-                <div class="sm-success">
-                    <div class="sm-success-icon">
-                        <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
-                            <path d="M5 13.5l5.5 5.5L21 8" stroke="#1a3a5c" stroke-width="2.2"
-                                stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <h3>Booking request sent!</h3>
-                    <p>The Britol Group team will contact you within 24 hours to confirm your cleaning schedule.</p>
-                    <div class="sm-success-contact">
-                        📞 <a href="tel:0405585405" style="color:#1a3a5c;">0405 585 405</a>
-                        &nbsp;&nbsp;·&nbsp;&nbsp;
-                        ✉️ <a href="mailto:info@britolgroup.com.au" style="color:#1a3a5c;">info@britolgroup.com.au</a>
-                    </div>
-                    <br><br>
-                    <button class="sm-btn-next" onclick="closeSchedulingModal()">Close</button>
-                </div>
-            </div>
-
-        </div><!-- /#schedulingModal -->
-    </div><!-- /#schedulingModalOverlay -->
+                </div><!-- /#schedulingModal -->
+            </div><!-- /#schedulingModalOverlay -->
 
 
-    <script src="src/js/preloader.js"></script>
-    <script src="src/js/navbar.js"></script>
-    <script src="src/js/back-to-top.js"></script>
-    <script src="src/js/testimonials.js"></script>
-    <script src="src/js/stats.js"></script>
-    <script src="src/js/animations.js"></script>
-    <script src="src/js/utils.js"></script>
-    <script src="src/js/api.js?v=2"></script>
-    <script src="src/js/forms.js?v=2"></script>
-    <script src="src/js/modal.js?v=2"></script>
+            <script src="src/js/preloader.js"></script>
+            <script src="src/js/navbar.js"></script>
+            <script src="src/js/back-to-top.js"></script>
+            <script src="src/js/testimonials.js"></script>
+            <script src="src/js/stats.js"></script>
+            <script src="src/js/animations.js"></script>
+            <script src="src/js/utils.js"></script>
+            <script src="src/js/api.js?v=2"></script>
+            <script src="src/js/forms.js?v=2"></script>
+            <script src="src/js/modal.js?v=2"></script>
 
-    <!-- Firestore Config Loader -->
-    <script type="module" src="firestore-config.js"></script>
+            <!-- Firestore Config Loader -->
+            <script type="module" src="firestore-config.js"></script>
 
-    <!-- Firestore Integration -->
-    <script type="module" src="firestore-integration.js"></script>
+            <!-- Firestore Integration -->
+            <script type="module" src="firestore-integration.js"></script>
 
-    <!-- Pricing Loader - Updates pricing from Firestore -->
-    <script type="module" src="pricing-loader.js"></script>
+            <!-- Pricing Loader - Updates pricing from Firestore -->
+            <script type="module" src="pricing-loader.js"></script>
 
-    <!-- Firebase SDK (CDN) -->
-    <script type="module">
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.4.0/firebase-app.js";
-        import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.4.0/firebase-analytics.js";
+            <!-- Firebase SDK (CDN) -->
+            <script type="module">
+                import { initializeApp } from "https://www.gstatic.com/firebasejs/11.4.0/firebase-app.js";
+                import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.4.0/firebase-analytics.js";
 
-        const firebaseConfig = {
-            apiKey: "AIzaSyCpqvFvgFMyA33LSBb2ejYeJTxaLH3zI4I",
-            authDomain: "temphostingbritol.firebaseapp.com",
-            projectId: "temphostingbritol",
-            storageBucket: "temphostingbritol.firebasestorage.app",
-            messagingSenderId: "391342443735",
-            appId: "1:391342443735:web:11504961067c0d0f5e3492",
-            measurementId: "G-ZDK8XGDJSK"
-        };
+                const firebaseConfig = {
+                    apiKey: "AIzaSyCpqvFvgFMyA33LSBb2ejYeJTxaLH3zI4I",
+                    authDomain: "temphostingbritol.firebaseapp.com",
+                    projectId: "temphostingbritol",
+                    storageBucket: "temphostingbritol.firebasestorage.app",
+                    messagingSenderId: "391342443735",
+                    appId: "1:391342443735:web:11504961067c0d0f5e3492",
+                    measurementId: "G-ZDK8XGDJSK"
+                };
 
-        const app = initializeApp(firebaseConfig);
-        const analytics = getAnalytics(app);
-    </script>
+                const app = initializeApp(firebaseConfig);
+                const analytics = getAnalytics(app);
+            </script>
 </body>
 
 </html>

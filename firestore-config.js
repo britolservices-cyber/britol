@@ -12,42 +12,42 @@ const DEFAULT_CONFIG = {
       name: "Office Cleaning",
       icon: "🏢",
       description: "Keep your workspace immaculate with our comprehensive office cleaning services. We handle everything from desks to floors.",
-      image: "images/office-cleaning.png",
+      image: "images/office clenaing 6.jpeg",
       category: "Commercial"
     },
     {
       name: "Medical Centre Cleaning",
       icon: "🏥",
       description: "Stringent sanitation protocols for clinics and healthcare facilities, meeting the highest hygiene standards.",
-      image: "images/medical-cleaning.png",
+      image: "images/medical center  cleaning.avif",
       category: "Healthcare"
     },
     {
       name: "Carpet Cleaning",
       icon: "🧹",
       description: "Deep steam cleaning and stain removal to restore your carpets to their original glory. Fresh and allergen-free.",
-      image: "images/carpet-cleaning.png",
+      image: "images/office cleaning 5.jpeg",
       category: "Specialized"
     },
     {
       name: "Body Corporate & Strata Cleaning",
       icon: "🏘️",
       description: "Professional common area maintenance for residential and commercial strata properties across Melbourne.",
-      image: "images/retail-cleaning.png",
+      image: "images/body cooperate.jpeg",
       category: "Commercial"
     },
     {
       name: "Childcare Centre Cleaning",
       icon: "🧒",
       description: "Safe, non-toxic cleaning for early learning centres. We use child-safe products to protect little ones.",
-      image: "images/childcare-cleaning.png",
+      image: "images/child center cleaning.jpg",
       category: "Specialized"
     },
     {
       name: "Retail & Common Area Cleaning",
       icon: "🛍️",
       description: "Inviting, spotless retail spaces that make a great impression on every customer who walks through the door.",
-      image: "images/retail-cleaning.png",
+      image: "images/office cleaning 3 .jpeg",
       category: "Commercial"
     },
     {
@@ -64,7 +64,7 @@ const DEFAULT_CONFIG = {
     emailLabel: "Email Address",
     emailPlaceholder: "john@example.com",
     phoneLabel: "Phone Number",
-    phonePlaceholder: "0405 585 505",
+    phonePlaceholder: "+61 468 622 786",
     serviceTypeLabel: "Service Type",
     propertyTypeLabel: "Property Type",
     detailsLabel: "Additional Details",
@@ -240,7 +240,7 @@ class FirestoreConfigLoader {
     grid.innerHTML = this.config.services.map(service => `
       <div class="service-card">
         <div class="service-card-img">
-          <img src="${service.image || 'images/placeholder.png'}" alt="${service.name}" loading="lazy" />
+          <img src="${service.image || 'images/logo.png'}" alt="${service.name}" loading="lazy" />
           <div class="service-icon">${service.icon || '🏢'}</div>
         </div>
         <div class="service-card-body">

@@ -8,6 +8,7 @@ function initNavbar() {
     const hamburger = document.querySelector('.hamburger');
     const navLinks = document.querySelector('.nav-links');
     const navAnchors = document.querySelectorAll('.nav-links a');
+    if (!navbar || !hamburger || !navLinks) return;
 
     // ── Navbar Scroll Effect ────────────────
     window.addEventListener('scroll', () => {

@@ -1,5 +1,5 @@
-import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-auth.js";
-import { getFirestore, doc, setDoc, getDoc } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-firestore.js";
+import { signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-auth.js";
+import { doc, setDoc, getDoc } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-firestore.js";
 
 const auth = window.firebaseAuth;
 const db = window.firebaseDb;
@@ -76,14 +76,6 @@ async function handleSavePricing(e) {
     e.preventDefault();
     
     const serviceId = this.dataset.service;
-    const formData = new FormData(this);
-    const inputs = this.querySelectorAll('input');
-    
-    const pricingData = {};
-    inputs.forEach(input => {
-        const fieldName = input.id.replace(new RegExp(`^${serviceId.replace(/-/g, '|')}`), '').replace(/^-/, '');
-        pricingData[input.id.substring(serviceId.length + 1) || input.id] = input.value;
-    });
 
     try {
         // Save to Firestore

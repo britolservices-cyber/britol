@@ -9,6 +9,10 @@ const resend = new Resend(process.env.RESEND_API_KEY);
 app.use(express.json());
 app.use(express.static(path.join(__dirname)));
 
+app.get('/admin.html', (req, res) => {
+  res.redirect('/admin/');
+});
+
 app.post('/api/send-booking', (req, res) => {
   handleBooking(req, res).catch(err => {
     console.error('Unhandled route error:', err);
@@ -149,7 +153,7 @@ async function handleBooking(req, res) {
             <td style="background:#f4f6f9;padding:20px 40px;text-align:center;border-top:1px solid #e8edf2;">
               <p style="margin:0;color:#999;font-size:12px;">
                 This email was automatically sent from the Britol Group website booking form.<br/>
-                📞 <a href="tel:0405585405" style="color:#1a3a5c;">0405 585 405</a>
+                📞 <a href="tel:+61468622786" style="color:#1a3a5c;">+61 468 622 786</a>
                 &nbsp;·&nbsp;
                 🌐 <a href="https://britolgroup.com.au" style="color:#1a3a5c;">britolgroup.com.au</a>
               </p>
